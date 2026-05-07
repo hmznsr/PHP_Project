@@ -1,0 +1,101 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    padding: 40px 16px;
+}
+
+.container {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    padding: 32px;
+    width: 100%;
+    max-width: 500px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 24px;
+}
+
+/* Add task form */
+form {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 10px 14px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+}
+
+input[type="text"]:focus {
+    border-color: #667eea;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #667eea;
+    color: white;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #5a6fd6;
+}
+
+button.delete {
+    background: #e53e3e;
+}
+
+button.delete:hover {
+    background: #c53030;
+}
+
+/* Task list */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 16px;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+    flex-wrap: wrap;
+}
+
+li:last-child {
+    border-bottom: none;
+}
+
+.title {
+    flex: 1;
+    font-size: 1rem;
+    color: #333;
+}
+
+li.done .title {
+    text-decoration: line-through;
+    color: #aaa;
+}
+
+.empty {
+    text-align: center;
+    color: #aaa;
+    margin-top: 24px;
+}
